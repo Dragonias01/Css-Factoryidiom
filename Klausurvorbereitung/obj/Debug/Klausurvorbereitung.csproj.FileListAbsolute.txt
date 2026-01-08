@@ -1,0 +1,16 @@
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\bin\Debug\Klausurvorbereitung.exe.config
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\bin\Debug\Klausurvorbereitung.exe
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\bin\Debug\Klausurvorbereitung.pdb
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\obj\Debug\Klausurvorbereitung.csproj.AssemblyReference.cache
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\obj\Debug\MainWindow.g.cs
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\obj\Debug\App.g.cs
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\obj\Debug\Klausurvorbereitung_MarkupCompile.cache
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\obj\Debug\Klausurvorbereitung_MarkupCompile.lref
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\obj\Debug\MainWindow.baml
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\obj\Debug\Klausurvorbereitung.g.resources
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\obj\Debug\Klausurvorbereitung.Properties.Resources.resources
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\obj\Debug\Klausurvorbereitung.csproj.GenerateResource.cache
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\obj\Debug\Klausurvorbereitung.csproj.CoreCompileInputs.cache
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\obj\Debug\Klausurvorbereitung.exe
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\obj\Debug\Klausurvorbereitung.pdb
+C:\Users\Schueler\source\repos\Klausurvorbereitung\Klausurvorbereitung\obj\Debug\Klausurvorbereitung.exe.config
